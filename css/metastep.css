@@ -1,0 +1,260 @@
+@font-face {
+  font-family: "DM Sans";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/DMSans-Regular.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "DM Sans";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/DMSans-Bold.ttf") format("truetype");
+}
+
+:root {
+  --navy: #071f3a;
+  --ink: #0b2340;
+  --body: #40536b;
+  --teal: #006e68;
+  --mint: #6aedd0;
+  --rule: #c8d8e1;
+}
+
+* { box-sizing: border-box; }
+body, h1, h2, h3, h4, p, figure { margin: 0; }
+body {
+  color: var(--ink);
+  background: #fff;
+  font: 1.0625rem/1.6 "DM Sans", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; text-underline-offset: .22em; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 3px solid #e69b16; outline-offset: 4px; }
+svg {
+  flex: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  fill: none;
+  vertical-align: middle;
+}
+.wrap { width: min(88%, 72rem); margin-inline: auto; }
+.skip {
+  position: absolute;
+  z-index: 2;
+  top: -10rem;
+  left: 1rem;
+  background: #fff;
+  padding: .7rem 1rem;
+}
+.skip:focus { top: 1rem; }
+
+/* The banner and the project title share one background. */
+.mast {
+  color: white;
+  background: linear-gradient(180deg, #03152ce6, #042348ac),
+              var(--navy) url("../images/background-main.png") center 44% / cover;
+}
+.bar, .identity, nav, footer .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.bar {
+  min-height: 5.25rem;
+  gap: 1rem;
+  border-bottom: 1px solid #ffffff38;
+}
+.identity {
+  gap: .75rem;
+  font-size: 1.16rem;
+  letter-spacing: -.025em;
+  font-weight: 700;
+}
+.identity:hover { text-decoration: none; }
+.identity svg, h1 span, nav a:hover { color: var(--mint); }
+.identity .slash { font-weight: 400; color: #a6bed4; }
+nav { gap: clamp(1.25rem, 3vw, 2.75rem); font-size: 1rem; }
+nav a { padding: .65rem 0; }
+.hero { padding: clamp(4rem, 6vw, 6rem) 0 clamp(4.5rem, 7.5vw, 7rem); text-align: center; }
+h1 { font-size: clamp(3.75rem, 8vw, 6.75rem); line-height: 1.05; letter-spacing: -.065em; }
+.subtitle {
+  margin: 1.3rem auto 0;
+  font-size: clamp(1.25rem, 2.25vw, 1.875rem);
+  letter-spacing: -.018em;
+  line-height: 1.38;
+  text-wrap: balance;
+}
+.subtitle span { display: block; }
+
+/* Research sections */
+.block { padding-block: clamp(4rem, 6vw, 5.75rem); }
+.split { display: grid; grid-template-columns: 28% 67%; gap: 5%; }
+h2 {
+  font-size: clamp(2.15rem, 3.5vw, 3rem);
+  letter-spacing: -.05em;
+  line-height: 1.12;
+}
+h2::before {
+  content: "";
+  display: block;
+  width: 2.3rem;
+  height: 3px;
+  background: #079883;
+  margin: 0 0 1rem;
+}
+.prose { color: var(--body); font-size: clamp(1.0625rem, 1.35vw, 1.1875rem); line-height: 1.65; }
+.prose strong { color: var(--ink); }
+.prose p + p { margin-top: 1rem; }
+.prose .question {
+  color: var(--teal);
+  font-size: 1.16em;
+  line-height: 1.42;
+  font-weight: 700;
+  letter-spacing: -.018em;
+  text-wrap: pretty;
+  margin-top: 1.45rem;
+}
+#overview { background: #f1f7fa; }
+.focuses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 2.6rem 0 2rem;
+  border-top: 1px solid var(--rule);
+}
+.focuses > div { padding: 1.8rem 1.65rem .6rem; }
+.focuses > div + div { border-left: 1px solid var(--rule); }
+.focuses > div:first-child { padding-left: 0; }
+.focuses > div:last-child { padding-right: 0; }
+.focuses svg { color: var(--teal); }
+.focuses h3 { margin: .9rem 0 .45rem; font-size: 1.3rem; line-height: 1.25; letter-spacing: -.03em; }
+.focuses p, figcaption { color: var(--body); font-size: 1rem; line-height: 1.55; }
+details { border-block: 1px solid var(--rule); }
+summary {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  gap: 1rem;
+  padding: 1rem 0;
+  font-weight: 700;
+  color: var(--teal);
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 1.6rem; line-height: 1; font-weight: 400; }
+details[open] summary::after { content: "−"; }
+figure { margin: 0 0 1.5rem; padding: 2%; border-radius: .5rem; background: white; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding-top: 1rem; font-size: .9375rem; }
+figcaption a { color: var(--teal); text-decoration: underline; }
+
+/* Publications are listed in reverse chronological order. */
+#publications h2 { margin-bottom: 2.4rem; }
+.year { display: grid; grid-template-columns: 14% 86%; border-top: 1px solid #adc2ce; }
+.year h3 {
+  padding-top: 1.6rem;
+  font-size: 1.875rem;
+  font-weight: 400;
+  letter-spacing: -.04em;
+  color: var(--teal);
+}
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 1.85rem;
+  padding-block: 2rem;
+}
+article + article { border-top: 1px solid #dae3ea; }
+article h4 {
+  max-width: 39em;
+  font-size: clamp(1.2rem, 1.7vw, 1.4375rem);
+  letter-spacing: -.023em;
+  line-height: 1.33;
+  text-wrap: pretty;
+}
+article p { margin-top: .6rem; font-size: 1rem; line-height: 1.5; color: var(--body); }
+.venue { margin-top: .3rem; font-size: .95rem; line-height: 1.5; color: #4e6175; }
+.note { display: inline-block; font-weight: 700; color: var(--teal); }
+.note::before { content: "·"; margin-inline: .3rem .5rem; }
+.links { display: flex; gap: .6rem; flex-wrap: wrap; }
+.links a {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-height: 2.5rem;
+  padding: .45rem .72rem;
+  border: 1px solid #a5c5c6;
+  border-radius: .35rem;
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--teal);
+}
+.links a:hover { background: #e4f8f3; border-color: var(--teal); text-decoration: none; }
+
+/* Funding and attribution */
+#fundings, footer { color: #fff; background: var(--navy); }
+#fundings h2::before { background: var(--mint); }
+#fundings .block { padding-block: 3.75rem; }
+.grant { font-size: clamp(1.35rem, 2.1vw, 1.8rem); font-weight: 700; line-height: 1.3; letter-spacing: -.025em; }
+.grant-info { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1.5rem; margin-top: .85rem; color: #d6e2ef; }
+.grant-info a, footer a { color: var(--mint); font-weight: 700; }
+footer .wrap { flex-wrap: wrap; border-top: 1px solid #ffffff38; padding: 1.5rem 0; font-size: .94rem; gap: .75rem; }
+
+@media (max-width: 64rem) {
+  .wrap { width: 90%; }
+  .identity { font-size: 1.05rem; gap: .55rem; }
+  nav { font-size: .94rem; gap: 1.25rem; }
+  .focuses > div { padding-inline: 1rem; }
+  .links { flex-direction: column; align-items: flex-end; }
+  article { gap: 1rem; }
+}
+@media (max-width: 54rem) {
+  .bar { flex-direction: column; justify-content: center; gap: .45rem; padding: 1.1rem 0 .5rem; }
+  nav { width: min(100%, 29rem); gap: .45rem; flex-wrap: wrap; }
+  .split { grid-template-columns: 1fr; gap: 1.5rem; }
+  .focuses { display: block; margin: 2rem 0 0; }
+  .focuses > div { padding: 1.35rem 0; display: grid; grid-template-columns: auto 1fr; gap: .4rem 1rem; }
+  .focuses > div + div { border-left: none; border-top: 1px solid var(--rule); }
+  .focuses h3 { margin: 0; align-self: center; }
+  .focuses p { grid-column: 2; }
+  .year { grid-template-columns: 12% 88%; }
+  .year h3 { font-size: 1.6rem; padding-top: 1.8rem; }
+}
+@media (max-width: 41rem) {
+  nav { font-size: clamp(.8rem, 3.45vw, .94rem); }
+  .hero { padding: 3.25rem 0 3.75rem; }
+  .subtitle { max-width: 23em; margin-top: 1rem; font-size: clamp(1.12rem, 4.6vw, 1.35rem); }
+  .subtitle span { display: inline; }
+  .block, #fundings .block { padding-block: 3rem; }
+  .prose { line-height: 1.58; }
+  .focuses h3 { font-size: 1.16rem; }
+  .focuses p, summary { font-size: 1rem; }
+  #publications h2 { margin-bottom: 1.6rem; }
+  .year { display: block; }
+  .year h3 { padding-top: 1.2rem; }
+  article { display: block; padding-block: 1.5rem; }
+  article:first-child { padding-top: .6rem; }
+  .links { flex-direction: row; margin-top: 1rem; }
+  .links a { min-height: 2.75rem; }
+  .grant-info { flex-direction: column; align-items: start; }
+  footer .wrap { font-size: .875rem; }
+}
+@media (max-width: 22rem) {
+  .identity { font-size: .96rem; gap: .4rem; }
+  nav { font-size: .75rem; gap: .25rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media print {
+  .mast, #fundings, footer { background: white; color: black; }
+  .bar, footer a { display: none; }
+  .hero, .block, #fundings .block { padding-block: 1.5rem; }
+  h1 span, .grant-info, .grant-info a { color: var(--ink); }
+  article, figure, .focuses { break-inside: avoid; }
+}

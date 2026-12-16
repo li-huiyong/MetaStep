@@ -1,317 +1,222 @@
-<!DOCTYPE html>
-
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="MetaStep">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="images/background-default.png">
-
-    <title>
-        MetaStep
-    </title>
-
-    <!-- Bootstrap Core CSS -->
-    <link href="./css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom CSS -->
-    <link href="./css/agency.css" rel="stylesheet">
-
-    <!-- Custom Fonts -->
-    <link href="./css/font-awesome.min.css" rel="stylesheet" >
-    <link href="./css/style.css" rel="stylesheet">
-
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <!-- <script type="text/javascript" async="" src="./js/analytics.js"></script>
-    <script async="" src="./js/js"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-
-        gtag('js', new Date());
-
-        gtag('config', 'UA-114495477-1');
-    </script> -->
-
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MetaStep | Kyushu University</title>
+  <meta name="description" content="MetaStep studies how AI guidance can help beginning programmers plan, monitor, and evaluate their own learning at Kyushu University.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MetaStep | Kyushu University">
+  <meta property="og:description" content="Large Language Model–Based Metacognitive Scaffolding in Introductory Programming Education">
+  <meta property="og:image" content="https://li-huiyong.github.io/MetaStep/images/background-main.png">
+  <meta name="theme-color" content="#071f3a">
+  <link rel="stylesheet" href="css/metastep.css">
 </head>
+<body id="top">
+  <a class="skip" href="#background">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+  </svg>
 
-<body id="page-top" class="index">
-
-    <!-- Navigation -->
-    <nav class="navbar navbar-default navbar-fixed-top">
-        <div class="container">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header page-scroll">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-            </button>
-
-            </div>
-
-            <!-- Collect the nav links, forms, and other content for toggling -->
-            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-                <ul class="nav navbar-nav navbar-right">
-                    <li class="hidden active">
-                        <a href=""></a>
-                    </li>
-                    <li class="">
-                        <a class="page-scroll" href="#background">Background</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#overview">Overview</a>
-                    </li> 
-                    <li>
-                        <a class="page-scroll" href="#publications">Publications</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#members">Members</a>
-                    </li>
-                    <li>
-                        <a class="page-scroll" href="#fundings">Fundings</a>
-                    </li>
-                </ul>
-            </div>
-            <!-- /.navbar-collapse -->
-        </div>
-        <!-- /.container-fluid -->
-    </nav> 
-
-
-
-
-    
-    <!-- Header -->
-    <header>
-        <div class="container">
-            <div class="intro-text" style="color:white;">
-
-                <br>  
-                <div class="intro-heading" style="color:white;">
-                    <a href="https://li-huiyong.github.io/MetaStep/" target="_blank">
-                        MetaStep: Large Language Model-based Metacognitive Scaffolding in Introductory Programming Education
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </header>
-
-    <!-- Background Section -->
-    <section id="background" style="padding-top: 30px;">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Background</h2>
-                </div>
-            </div>
-            <div class="row text-justify">
-                <div class="col-md-12" >
-
-                    <p class="large text-muted ">
-                        The integration of artificial intelligence (AI) into educational settings has the potential to revolutionize the way students learn knowledges and skills. Large language models (LLMs) possess unique advantages in this domain owing to their advanced natural language processing capabilities. They can offer real-time feedback and interactions that are sensitive to the individual’s learning context, understanding level, and specific challenges (Darvishi et al., 2024). 
-
-                        <br>However, a common concern is that learners may rely too heavily on the LLMs response and are used to getting answers directly without learning processes (Becker et al., 2023). It will make the learners lose learning opportunity to develop their problem solving and metacognitive skills (Prasad & Sane, 2024). This harmful effect becomes more serious in the introductory programming in university since it’s a challenging process in programming learning for freshman students.
-                        
-                        <br>Consequently, the key question is: how can LLM be integrated into introductory programming learning by avoiding its harmful effects?
-                        
-                        <br>To solve this problem, it calls for an individual-level adaptive scaffolding for self-regulated programming learning to gradually transfer the regulation control from AI to students. 
-                    </p>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-<!-- Overview Section -->
-<section id="overview" class="bg-mid-gray">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-12 text-center">
-                <h2 class="section-heading">Overview</h2>
-            </div>
-        </div>
-        <div class="row text-justify">
-            <div class="col-md-12">
-                
-                <p class = "large text-muted">
-                    This project aims to develop MetaStep, an LLM-based support system designed to promote self-regulated learning in introductory programming education. By seamlessly integrating students’ cognitive and metacognitive models into LLM-based scaffolding, MetaStep enables a gradual transfer of regulatory control from AI to students, supporting their development into self-directed learners.
-                </p>
-                
-            </div>
-        </div>
-        <div class="wp-block-columns is-layout-flex wp-container-7">
-        <div class="wp-block-column is-layout-flow">
-        <figure class="wp-block-image aligncenter size-medium">
-        <center>
-
-            <img decoding="async" loading="lazy" src="images/coderunner-agent.png" width="100%"> 
-
-        </center>  
-        </figure>  
-        </div>
-        </div>
-      
-    </div>
-</section>
-
-
-
-
-
-    <!-- Publications Section -->
-    <section id="publications">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Publications</h2>
-                </div>
-            </div>
-
-             <div class="row">
-                <div class="col-lg-1 text-justify">
-                    &nbsp;
-                </div>
-                <div class="col-lg-10 text-justify">
-
-    <ul class="row large text-muted">
-    <li>
-        Boxuan Ma, Huiyong Li, Li Chen, Yiling Dai, Gen Li, Wei Shi, Kyosuke Takami, Shin’Ichi Konomi. (2027). <strong>How Learners Use AI Support During Programming Problem Solving in an SRL-Scaffolded Environment.</strong>
-        <em>Proceedings of the 17th International Conference on Learning Analytics and Knowledge (LAK27)</em>, in press.
-        <a href="https://www.researchgate.net/publication/418657706_How_Learners_Use_AI_Support_During_Programming_Problem_Solving_in_an_SRL-Scaffolded_Environment" target="_blank" rel="noopener" aria-label="PDF of the LAK27 paper on ResearchGate">PDF</a>
-    </li>
-    <li>
-        Boxuan Ma, Huiyong Li, Kyosuke Takami, Shin’Ichi Konomi. (2026). <strong>CodeRunner Agent: An Open-Source Moodle Plugin for LLM-Powered Self-Regulated Learning Support in Programming Practice.</strong>
-        <em>Proceedings of the 34th International Conference on Computers in Education (ICCE2026)</em>, December 2026.
-        <a href="https://www.researchgate.net/publication/419374588_CodeRunner_Agent_An_Open-Source_Moodle_Plugin_for_LLM-Powered_Self-Regulated_Learning_Support_in_Programming_Practice" target="_blank" rel="noopener" aria-label="PDF of the ICCE2026 CodeRunner Agent paper on ResearchGate">PDF</a>
-    </li>
-    <li>
-        Boxuan Ma, Huiyong Li. (2026). <strong>Deriving Common Novice Programming Error Patterns from Student Submissions using LLMs.</strong>
-        <em>Proceedings of the 2nd International Conference on Learning Evidence and Analytics (ICLEA2026)</em>
-        <a href="https://library.apsce.net/index.php/ICLEA/article/view/6321" target="_blank">PDF</a>
-        <a href="https://www.researchgate.net/publication/408573461_Deriving_Common_Novice_Programming_Error_Patterns_from_Student_Submissions_using_LLMs" target="_blank">Poster</a>
-    </li>
-    <li>
-        Huiyong Li, Boxuan Ma. (2026). <strong>Multimodal Learning Analytics for Programming: Cognitive Difficulties, Attention Dynamics, and Physiological Regulation.</strong>
-        <em>Proceedings of the 18th International Conference on Educational Data Mining (EDM2026)</em>
-        https://doi.org/10.5281/zenodo.21039831 
-        <a href="https://doi.org/10.5281/zenodo.21039830" target="_blank">PDF</a>
-    </li>
-    <li>
-        Takuya Iwanaga, Huiyong Li*, Boxuan Ma, Chengjiu Yin. (2026). <strong>Visual Attention Transitions and Self-Regulated Help Seeking in Programming Comprehension.</strong>
-        <em>Proceedings of the International Conference on Artificial Intelligence in Education 2026 (AIED2026)</em>
-        https://doi.org/10.1007/978-3-032-29770-9_8 
-        <a href="https://www.researchgate.net/publication/408145402_Visual_Attention_Transitions_and_Self-regulated_Help_Seeking_in_Programming_Comprehension" target="_blank">PDF</a>
-    </li>
-    <li>
-        Yiling Dai, Boxuan Ma, Huiyong Li*, Patrick Ocheja, Kyoungwon Seo, Brendan Flanagan. (2026). <strong>HAI-Agency: Workshop on Orchestrating Human and AI Agency for Proactive and Reflective Learning.</strong>
-        <em>Proceedings of the International Conference on Artificial Intelligence in Education 2026 (AIED2026)</em>
-        https://doi.org/10.1007/978-3-032-29794-5_5 
-        <a href="https://www.researchgate.net/publication/408145100_HAI-Agency_Workshop_on_Orchestrating_Human_and_AI_Agency_for_Proactive_and_Reflective_Learning" target="_blank">PDF</a>
-    </li>
-    <li>
-        Huiyong Li, Boxuan Ma. (2025). <strong>CodeRunner Agent: Integrating AI Feedback and Self-Regulated Learning to Support Programming Education.</strong>
-        <em>Proceedings of the 33rd International Conference on Computers in Education (ICCE2025)</em>.
-        <a href="https://www.researchgate.net/publication/393975868_CodeRunner_Agent_Integrating_AI_Feedback_and_Self-Regulated_Learning_to_Support_Programming_Education" target="_blank">Full PDF</a>
-        <a href="https://library.apsce.net/index.php/ICCE/article/view/5975" target="_blank">Short PDF</a>
-    </li>
-    <li>
-        Huiyong Li, Boxuan Ma, Chengjiu Yin. (2025). <strong>Examining Metacognitive Difficulties in Learning Programming: Analysis of Student Behavior and Strategy.</strong>
-        <em>Proceedings of the 1st International Conference on Learning Evidence and Analytics (ICLEA2025)</em>.
-        (Best Short Paper Award)
-        <a href="https://library.apsce.net/index.php/ICLEA/article/view/5520" target="_blank">PDF</a>
-    </li>
-    <li>
-        Huiyong Li, Boxuan Ma. (2025). <strong>Design of AI-Powered Tool for Self-Regulation Support in Programming Education.</strong>
-        arXiv preprint <a href="https://doi.org/10.48550/arXiv.2504.03068" target="_blank">arXiv:2504.03068</a>.
-        Presented in CHI 2025 Workshop: <em>Augmented Educators and AI: Shaping the Future of Human-AI Collaboration in Learning</em>.
-    </li>
-    </ul>
-
-                </div>
-                <div class="col-lg-1 text-justify">
-                    &nbsp;
-                </div>
-
-            </div> 
-
-        </div>
-    </section>
-
-    
-    <!-- Members Section -->
-    <!--<section id="members" class="bg-mid-gray">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Members</h2>
-                </div>
-            </div>
-            </br>            </br>            </br>
-
-            
-       <div class="row speakers">
-                <div class="col-sm-4">
-                    <div class="team-member">
-                        <a href="https://www.let.media.kyoto-u.ac.jp/en/member/former-members/" target="_blank">
-                            <img src="images/portrait-sample-m.jpg" style="height: 200px; width:200px;" class="img-responsive img-circle">
-                        </a>
-                        <h4><a href="https://www.let.media.kyoto-u.ac.jp/en/member/former-members/" target="_blank">Member A</a></h4>
-                        <p class="text-muted">AP<br> KU </p>
-                    </div>
-                </div>
-                <div class="col-sm-8 text-justify ">
-                    <p class="text-muted" style="font-size: 16px;">
-                        Short Bio: XXX
-        </div>
-
+  <header class="mast">
+    <div class="wrap">
+      <div class="bar">
+        <a href="#top" class="identity">
+          <svg width="32" height="32" viewBox="0 0 36 34" aria-hidden="true">
+            <path d="M2 30h9v-8h9v-8h9" stroke-width="3.5"/>
+            <path d="M29 1Q29 7 23 7Q29 7 29 13Q29 7 35 7Q29 7 29 1Z" stroke-width="1" fill="currentColor"/>
+          </svg>
+          <span>MetaStep</span> <span class="slash">/</span> <span>Kyushu University</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="#background">Background</a>
+          <a href="#overview">Overview</a>
+          <a href="#publications">Publications</a>
+          <a href="#fundings">Funding</a>
+        </nav>
       </div>
-    </section>-->
+      <div class="hero">
+        <h1>Meta<span>Step</span></h1>
+        <p class="subtitle"><span>Large Language Model–Based Metacognitive Scaffolding</span> <span>in Introductory Programming Education</span></p>
+      </div>
+    </div>
+  </header>
 
-
-    <!-- Fundings Section -->
-    <section id="fundings" class="bg-mid-gray">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center">
-                    <h2 class="section-heading">Fundings</h2>
-                    <h4> JSPS Grant-in-Aid for Early-Career Scientists <a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25K17078/" target="_blank">(25K17078)</a>
-                        <p>2025-04-01 – 2028-03-31</p>
-                    </h4>
-                </div>
-            </div>
-
-        </div>
+  <main>
+    <section id="background" class="wrap block split" aria-labelledby="background-title">
+      <h2 id="background-title">Background</h2>
+      <div class="prose">
+        <p>Beginning programmers face two challenges at once. As they learn how code works, they also need to judge their progress, recognize gaps in their understanding, and decide when to seek help. These skills are central to self-regulated learning.</p>
+        <p>Large language models (LLMs) can offer immediate feedback tailored to a student’s code. Yet a complete solution can leave little room for students to diagnose an error, test their reasoning, or reconsider their approach.</p>
+        <p class="question">How can AI guide novice programmers while gradually giving them more control over their own learning?</p>
+      </div>
     </section>
-    
 
+    <section id="overview" aria-labelledby="overview-title">
+      <div class="wrap block">
+        <div class="split">
+          <h2 id="overview-title">Overview</h2>
+          <div class="prose">
+            <p>At Kyushu University, MetaStep studies how AI can support self-regulated learning in introductory programming courses. We use learning analytics to model what students understand about programming and how they plan, monitor, and evaluate their work. Our goal is to adapt hints to each learner’s needs and gradually reduce guidance as they gain independence.</p>
+            <p>We study this form of metacognitive scaffolding through <strong>CodeRunner Agent</strong>, an open-source Moodle plugin. The agent uses the task and the student’s code to generate hints with an LLM. These hints guide students as they plan a solution, write code, correct errors, and reflect on their work.</p>
+          </div>
+        </div>
+        <div class="focuses">
+          <div>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-5 6 5 6m10-12 5 6-5 6M14 3l-4 18"/></svg>
+            <h3>Programming difficulties</h3>
+            <p>We trace recurring errors across code submissions and test results to identify concepts that students struggle to apply.</p>
+          </div>
+          <div>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16H5a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-6l-6 5zM7 8h10M7 12h6"/></svg>
+            <h3>Help seeking and feedback</h3>
+            <p>We examine when students ask for AI assistance, which suggestions they follow, and how they revise their code afterward.</p>
+          </div>
+          <div>
+            <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12Q12-4 23 12Q12 28 1 12Z"/><circle cx="12" cy="12" r="3.3"/></svg>
+            <h3>Attention and self-regulation</h3>
+            <p>We combine interaction logs, eye tracking, and physiological data to study how students shift their attention and adjust their strategies when they encounter difficulties.</p>
+          </div>
+        </div>
+        <details>
+          <summary>View the CodeRunner Agent system diagram</summary>
+          <figure>
+            <img loading="lazy" width="1734" height="968" src="images/coderunner-agent.png" alt="CodeRunner Agent connects Moodle exercises, automated tests, and learning records. The agent draws on course materials and learner activity to provide hints. Instructors configure the support and review engagement and performance.">
+            <figcaption>CodeRunner Agent connects programming practice in Moodle with AI feedback and learning analytics. <a href="images/coderunner-agent.png" target="_blank" rel="noopener">Open full-size diagram</a></figcaption>
+          </figure>
+        </details>
+      </div>
+    </section>
 
-    <!-- jQuery -->
-    <script src="./js/jquery.js"></script>
+    <section id="publications" class="wrap block" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publications</h2>
+      <section class="year" aria-labelledby="year-2027">
+        <h3 id="year-2027">2027</h3>
+        <div>
+          <article>
+            <div>
+              <h4>How Learners Use AI Support During Programming Problem Solving in an SRL-Scaffolded Environment</h4>
+              <p>Boxuan Ma, Huiyong Li, Li Chen, Yiling Dai, Gen Li, Wei Shi, Kyosuke Takami, Shin’Ichi Konomi</p>
+              <div class="venue">17th International Conference on Learning Analytics and Knowledge (LAK27) · <time datetime="2027-03">March 2027</time></div>
+            </div>
+            <div class="links">
+              <a href="https://www.researchgate.net/publication/418657706_How_Learners_Use_AI_Support_During_Programming_Problem_Solving_in_an_SRL-Scaffolded_Environment" target="_blank" rel="noopener" aria-label="PDF for How Learners Use AI Support During Programming Problem Solving in an SRL-Scaffolded Environment">PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="year" aria-labelledby="year-2026">
+        <h3 id="year-2026">2026</h3>
+        <div>
+          <article>
+            <div>
+              <h4>CodeRunner Agent: An Open-Source Moodle Plugin for LLM-Powered Self-Regulated Learning Support in Programming Practice</h4>
+              <p>Boxuan Ma, Huiyong Li, Kyosuke Takami, Shin’Ichi Konomi</p>
+              <div class="venue">34th International Conference on Computers in Education (ICCE2026) · <time datetime="2026-12">December 2026</time></div>
+            </div>
+            <div class="links">
+              <a href="https://www.researchgate.net/publication/419374588_CodeRunner_Agent_An_Open-Source_Moodle_Plugin_for_LLM-Powered_Self-Regulated_Learning_Support_in_Programming_Practice" target="_blank" rel="noopener" aria-label="PDF for CodeRunner Agent: An Open-Source Moodle Plugin for LLM-Powered Self-Regulated Learning Support in Programming Practice">PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h4>Deriving Common Novice Programming Error Patterns from Student Submissions using LLMs</h4>
+              <p>Boxuan Ma, Huiyong Li</p>
+              <div class="venue">2nd International Conference on Learning Evidence and Analytics (ICLEA2026)</div>
+            </div>
+            <div class="links">
+              <a href="https://library.apsce.net/index.php/ICLEA/article/view/6321" target="_blank" rel="noopener" aria-label="PDF for Deriving Common Novice Programming Error Patterns from Student Submissions using LLMs">PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://www.researchgate.net/publication/408573461_Deriving_Common_Novice_Programming_Error_Patterns_from_Student_Submissions_using_LLMs" target="_blank" rel="noopener" aria-label="Poster for Deriving Common Novice Programming Error Patterns from Student Submissions using LLMs">Poster <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h4>Multimodal Learning Analytics for Programming: Cognitive Difficulties, Attention Dynamics, and Physiological Regulation</h4>
+              <p>Huiyong Li, Boxuan Ma</p>
+              <div class="venue">18th International Conference on Educational Data Mining (EDM2026)</div>
+            </div>
+            <div class="links">
+              <a href="https://doi.org/10.5281/zenodo.21039831" target="_blank" rel="noopener" aria-label="DOI for Multimodal Learning Analytics for Programming: Cognitive Difficulties, Attention Dynamics, and Physiological Regulation">DOI <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://doi.org/10.5281/zenodo.21039830" target="_blank" rel="noopener" aria-label="PDF for Multimodal Learning Analytics for Programming: Cognitive Difficulties, Attention Dynamics, and Physiological Regulation">PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h4>Visual Attention Transitions and Self-Regulated Help Seeking in Programming Comprehension</h4>
+              <p>Takuya Iwanaga, Huiyong Li*, Boxuan Ma, Chengjiu Yin</p>
+              <div class="venue">International Conference on Artificial Intelligence in Education 2026 (AIED2026)</div>
+            </div>
+            <div class="links">
+              <a href="https://doi.org/10.1007/978-3-032-29770-9_8" target="_blank" rel="noopener" aria-label="DOI for Visual Attention Transitions and Self-Regulated Help Seeking in Programming Comprehension">DOI <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://www.researchgate.net/publication/408145402_Visual_Attention_Transitions_and_Self-regulated_Help_Seeking_in_Programming_Comprehension" target="_blank" rel="noopener" aria-label="PDF for Visual Attention Transitions and Self-Regulated Help Seeking in Programming Comprehension">PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h4>HAI-Agency: Workshop on Orchestrating Human and AI Agency for Proactive and Reflective Learning</h4>
+              <p>Yiling Dai, Boxuan Ma, Huiyong Li*, Patrick Ocheja, Kyoungwon Seo, Brendan Flanagan</p>
+              <div class="venue">International Conference on Artificial Intelligence in Education 2026 (AIED2026)</div>
+            </div>
+            <div class="links">
+              <a href="https://doi.org/10.1007/978-3-032-29794-5_5" target="_blank" rel="noopener" aria-label="DOI for HAI-Agency: Workshop on Orchestrating Human and AI Agency for Proactive and Reflective Learning">DOI <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://www.researchgate.net/publication/408145100_HAI-Agency_Workshop_on_Orchestrating_Human_and_AI_Agency_for_Proactive_and_Reflective_Learning" target="_blank" rel="noopener" aria-label="PDF for HAI-Agency: Workshop on Orchestrating Human and AI Agency for Proactive and Reflective Learning">PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="year" aria-labelledby="year-2025">
+        <h3 id="year-2025">2025</h3>
+        <div>
+          <article>
+            <div>
+              <h4>CodeRunner Agent: Integrating AI Feedback and Self-Regulated Learning to Support Programming Education</h4>
+              <p>Huiyong Li, Boxuan Ma</p>
+              <div class="venue">33rd International Conference on Computers in Education (ICCE2025)</div>
+            </div>
+            <div class="links">
+              <a href="https://www.researchgate.net/publication/393975868_CodeRunner_Agent_Integrating_AI_Feedback_and_Self-Regulated_Learning_to_Support_Programming_Education" target="_blank" rel="noopener" aria-label="Full PDF for CodeRunner Agent: Integrating AI Feedback and Self-Regulated Learning to Support Programming Education">Full PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://library.apsce.net/index.php/ICCE/article/view/5975" target="_blank" rel="noopener" aria-label="Short PDF for CodeRunner Agent: Integrating AI Feedback and Self-Regulated Learning to Support Programming Education">Short PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h4>Examining Metacognitive Difficulties in Learning Programming: Analysis of Student Behavior and Strategy</h4>
+              <p>Huiyong Li, Boxuan Ma, Chengjiu Yin</p>
+              <div class="venue">1st International Conference on Learning Evidence and Analytics (ICLEA2025) <span class="note">Best Short Paper Award</span></div>
+            </div>
+            <div class="links">
+              <a href="https://library.apsce.net/index.php/ICLEA/article/view/5520" target="_blank" rel="noopener" aria-label="PDF for Examining Metacognitive Difficulties in Learning Programming: Analysis of Student Behavior and Strategy">PDF <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+          <article>
+            <div>
+              <h4>Design of AI-Powered Tool for Self-Regulation Support in Programming Education</h4>
+              <p>Huiyong Li, Boxuan Ma</p>
+              <div class="venue">CHI 2025 Workshop · Augmented Educators and AI: Shaping the Future of Human-AI Collaboration in Learning</div>
+            </div>
+            <div class="links">
+              <a href="https://doi.org/10.48550/arXiv.2504.03068" target="_blank" rel="noopener" aria-label="arXiv for Design of AI-Powered Tool for Self-Regulation Support in Programming Education">arXiv <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
 
-    <!-- Bootstrap Core JavaScript -->
-    <script src="./js/bootstrap.min.js"></script>
-
-    <!-- Plugin JavaScript -->
-    <script src="./js/jquery.easing.min.js"></script>
-    <script src="./js/classie.js"></script>
-    <script src="./js/cbpAnimatedHeader.js"></script>
-
-    <!-- Contact Form JavaScript -->
-    <script src="./js/contact_me.js"></script>
-
-    <!-- Custom Theme JavaScript -->
-    <script src="./js/agency.js"></script>
-
-
-
-
-</body></html>
+    <section id="fundings" aria-labelledby="funding-title">
+      <div class="wrap block split">
+        <h2 id="funding-title">Funding</h2>
+        <div>
+          <p class="grant">JSPS Grant-in-Aid for Early-Career Scientists</p>
+          <p class="grant-info"><a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25K17078/" target="_blank" rel="noopener">KAKENHI 25K17078 <svg width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#external"/></svg></a> <span>April 2025 – March 2028</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>© 2025–2026 MetaStep</p>
+      <a href="#top">Back to top <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>
